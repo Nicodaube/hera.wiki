@@ -1,4 +1,4 @@
-# Introduction
+# :information_source: Usage
 
 Hera measure is one of the most important modules in the hera framework. It defines the behaviour (check informations on [erlang behaviors](https://www.erlang.org/doc/system/design_principles.html)) that you can use inside your application to gather data from any source. To use it add the two following lines at the top of your module : 
 ```
@@ -6,9 +6,9 @@ Hera measure is one of the most important modules in the hera framework. It defi
 -export([init/1, measure/1]).
 ```
 
-The hera measure behavior requires two simple function to work. 
+# :hammer: API/Function to implement
 
-# The `init(Args)` function
+# `init(Args)`:
 
 This function will be called once when the module implementing the hera_measure behavior is spawned. It is here that you can do all the calibration and initial configuration of your process. To finish the initialization phase of your process, you will need to return something of the form : `{ok, INITIAL_STATE, HERA_INTERNAL_STATE}` where : 
 * **INITIAL_STATE** contains the initial state available afterwards in the measure function. It is usually formed as a map. If you want to store your data on the same device, it is usually good to at least set an internal sequence number in that state (see later why).
@@ -20,7 +20,7 @@ This function will be called once when the module implementing the hera_measure 
     5) `seq` for the initial measure sequence number.
     6) `iter` for the maximum number of iteration (can be set to the atom : infinity).
 
-# The `measure(State)` function:
+# `measure(State)`:
 
 Here lies the heart of the hera_measure behavior. You can here implement your measure logic. To end a measure function you can either return : 
 * `{undefined, NEW_INTERNAL_STATE}` when you want to discard your measure.
