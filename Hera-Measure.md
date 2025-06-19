@@ -34,5 +34,5 @@ If you also want to save your measure in the current hera instance, you can do s
 
 To start a hera_measure module, simply use `hera:start_measure(MODULE_NAME, ARGS)`.
 
-| [:arrow_backward: Previous Page](https://github.com/Nicodaube/hera/wiki/Adding-Hera-to-a-GRiSP-project) | [:house:](https://github.com/Nicodaube/hera/wiki/Home) | [:arrow_forward: Next Page](https://github.com/Nicodaube/hera/wiki/Home)
+| [:arrow_backward: Previous Page](https://github.com/Nicodaube/hera/wiki/Adding-Hera-to-a-GRiSP-project) | [:house:](https://github.com/Nicodaube/hera/wiki/Home) | [:arrow_forward: Next Page](https://github.com/Nicodaube/hera/wiki/Hera-Data)
 | --- | --- | ---
