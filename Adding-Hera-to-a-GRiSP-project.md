@@ -12,5 +12,5 @@ First, insert the hera and hera_synchronization dependencies inside your `rebar3
 
 Then use the `rebar3 grisp build` command to build your project. You should see that it downloads all the dependencies inside your project. In case you modify something to a customized hera version, don't forget to upgrade the framework with each commit : `rebar3 upgrade hera`
 
-| :heavy_equals_sign: | [:house:](https://github.com/Nicodaube/hera/wiki/Home) | [:arrow_forward: Next Page](https://github.com/Nicodaube/hera/wiki/hera_logic)
+| :heavy_equals_sign: | [:house:](https://github.com/Nicodaube/hera/wiki/Home) | [:arrow_forward: Next Page](https://github.com/Nicodaube/hera/wiki/Hera-Measure)
 | --- | --- | ---
