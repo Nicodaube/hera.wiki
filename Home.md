@@ -4,7 +4,7 @@ Here you can find a complete tutorial of how to use hera and the role of each he
 
 # Starting with Hera
 
-:gear: [Adding Hera to a GRiSP project](https://github.com/Nicodaube/hera/wiki/Adding-Hera-to-a-GRiSP-project)
+:gear: [Setting up Hera](https://github.com/Nicodaube/hera/wiki/Setting-up-Hera)
 
 # Hera modules
 
