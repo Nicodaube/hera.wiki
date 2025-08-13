@@ -26,6 +26,7 @@ Here lies the heart of the hera_measure behavior. You can here implement your me
 * `{undefined, NEW_INTERNAL_STATE}` when you want to discard your measure.
 * `{ok, Vals, NEW_INTERNAL_STATE}` when you accept your measure, this will send a `{hera_data, NAME, NODE, SEQ, Vals}` message to all known devices with the name and seq coming from the hera internal state and the node being the current node identificator.
 * `{ok, Vals, NAME, FROM, NEW_INTERNAL_STATE} also when you accept your measure, this will allow you to have a more personalized message though. It will send a message of type `{hera_data, NAME, FROM, SEQ, Vals}`.
+* {no_share, NEW_INTERNAL_STATE} same as undefined but act as a real hera measure iteration.
 * `{stop, Reason}` when an error occurred and you want this hera_measure process to die. 
 
 If you also want to save your measure in the current hera instance, you can do so by adding a `hera_data:store(NAME, FROM, SEQ, Vals)` line before returning. It is not done in the behavior to allow more flexibility, since the store can sometime take a bit of time.
